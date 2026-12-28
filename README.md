@@ -9,7 +9,7 @@ Trabajo con datos operativos para dar visibilidad a la operación logística, au
 | Proyecto | Qué puedes revisar |
 | --- | --- |
 | [Encobox Data Survival Kit](https://github.com/KellyGermano/encobox-data-survival-kit) | Prototipo con scripts de extracción y limpieza en Python, generador de datos sintéticos y dashboard en Streamlit. |
-| [API de pronóstico de demanda](https://github.com/KellyGermano/demand-forecasting) | Pipeline de entrenamiento y evaluación, API con FastAPI, pruebas automatizadas y configuración de Docker y GitHub Actions. |
+| [API de pronóstico de demanda](https://github.com/KellyGermano/demand-forecasting) | Pipeline de entrenamiento y evaluación, API con FastAPI, pruebas automatizadas y configuración de Docker y GitHub Actions. [Probar demo](https://kellygermano.com/demand-forecasting/). |
 
 ## Contacto
 
